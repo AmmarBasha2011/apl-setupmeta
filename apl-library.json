@@ -1,20 +1,20 @@
 {
-  "name": "setupmeta",
-  "package": "setupmeta",
-  "version": "1.0.0",
-  "title": "مكتبة setupmeta — مكتبة setupmeta للغة APL للغة APL",
-  "description": "مكتبة setupmeta للغة APL. كلمات عربية للغة APL تلف حزمة setupmeta.",
-  "entry": "setupmeta_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "setupmeta"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "setupmeta"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-setupmeta"
+ "name": "setupmeta",
+ "package": "setupmeta",
+ "version": "1.0.0",
+ "title": "مكتبة setupmeta للغة APL",
+ "description": "مكتبة setupmeta للغة APL. كلمات عربية للغة APL تلف حزمة setupmeta.",
+ "entry": "setupmeta_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "setupmeta"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "setupmeta"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-setupmeta"
 }
